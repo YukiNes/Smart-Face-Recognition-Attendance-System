@@ -1,0 +1,31 @@
+# Compiled executables
+main
+deepseek_AA
+*.out
+*.exe
+
+# Lock files
+.~lock*
+
+# Logs and records
+*.csv
+log*.txt
+report.txt
+
+# API keys and secrets - IMPORTANT: Do not commit config.h
+config.h
+api_keys.h
+*api*.txt
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Archives
+*.zip
