@@ -1,0 +1,18 @@
+#ifndef CONFIG_H
+#define CONFIG_H
+
+// Baidu Face API Configuration
+// Get your credentials from: https://cloud.baidu.com/
+namespace BaiduConfig {
+    const std::string APP_ID = "YOUR_BAIDU_APP_ID";
+    const std::string API_KEY = "YOUR_BAIDU_API_KEY";
+    const std::string SECRET_KEY = "YOUR_BAIDU_SECRET_KEY";
+}
+
+// DeepSeek API Configuration
+// Get your API key from: https://platform.deepseek.com/
+namespace DeepSeekConfig {
+    const std::string API_KEY = "YOUR_DEEPSEEK_API_KEY";
+}
+
+#endif
